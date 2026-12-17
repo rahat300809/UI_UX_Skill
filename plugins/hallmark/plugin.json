@@ -1,0 +1,17 @@
+{
+  "name": "hallmark",
+  "displayName": "Hallmark Anti-Slop Design",
+  "version": "2.0.0",
+  "description": "Anti-AI-slop design skill with 50 curated material themes, job-first layouts, and browser craft gates.",
+  "author": {
+    "name": "Together AI / nutlope",
+    "url": "https://github.com/nutlope/hallmark"
+  },
+  "homepage": "https://www.usehallmark.com",
+  "repository": "https://github.com/nutlope/hallmark",
+  "suggestedPrompts": [
+    "Design a fresh, humanized landing page using Hallmark themes without AI slop",
+    "Audit this UI against Hallmark Floor, Reflex, and Finish craft gates",
+    "Build a job-first dashboard layout using Hallmark material tokens"
+  ]
+}

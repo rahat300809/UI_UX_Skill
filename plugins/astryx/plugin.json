@@ -1,0 +1,17 @@
+{
+  "name": "astryx",
+  "displayName": "Astryx Design System",
+  "version": "1.0.0",
+  "description": "Meta's open-source, agent-ready React 19+ & StyleX design system with 150+ accessible components, themes, templates, and CLI workflows.",
+  "author": {
+    "name": "Meta",
+    "url": "https://github.com/meta/astryx"
+  },
+  "homepage": "https://astryx.atmeta.com",
+  "repository": "https://github.com/meta/astryx",
+  "suggestedPrompts": [
+    "Initialize Astryx design system and theme in this React project",
+    "List available Astryx components and build a responsive dashboard layout",
+    "Customize Astryx theme tokens for light and dark mode"
+  ]
+}

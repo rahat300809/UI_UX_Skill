@@ -1,0 +1,17 @@
+{
+  "name": "hairline",
+  "displayName": "Hairline Isometric Figures",
+  "version": "1.0.0",
+  "description": "Pointer-reactive isometric line figures for React and vanilla DOM, plus skills to adopt or author custom technical illustrations.",
+  "author": {
+    "name": "Lucas Markes",
+    "url": "https://github.com/lucasmarkes/hairline"
+  },
+  "homepage": "https://hairline.lucasmarkes.com",
+  "repository": "https://github.com/lucasmarkes/hairline",
+  "suggestedPrompts": [
+    "Adopt a pointer-reactive Hairline isometric figure for this hero section",
+    "Create a custom minimal isometric Hairline illustration matching our product",
+    "Integrate @lucasmarkes/hairline into this React app with theme tokens"
+  ]
+}

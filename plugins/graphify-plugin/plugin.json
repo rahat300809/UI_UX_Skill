@@ -1,0 +1,11 @@
+{
+  "name": "graphify-plugin",
+  "displayName": "Graphify Knowledge Graph",
+  "version": "1.0.0",
+  "description": "Local AST-based knowledge graph navigation and token-saving codebase queries across every project.",
+  "suggestedPrompts": [
+    "Build or update the local Graphify knowledge graph for this workspace",
+    "Query the architecture and shortest dependency path between two modules",
+    "Show the top god nodes and community overview of this repository"
+  ]
+}

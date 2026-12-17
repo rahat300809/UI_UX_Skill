@@ -1,0 +1,17 @@
+{
+  "name": "unslop",
+  "displayName": "Unslop UI Redline Polish",
+  "version": "1.0.0",
+  "description": "Turns vibecoded, AI-looking UI into a humanized, intentionally designed interface via pass-by-pass redline reviews.",
+  "author": {
+    "name": "Damir Sokolovsky",
+    "url": "https://github.com/heydamir/unslop"
+  },
+  "homepage": "https://heydamir.design",
+  "repository": "https://github.com/heydamir/unslop",
+  "suggestedPrompts": [
+    "Run an unslop redline audit on this screen and fix AI-looking visual tropes",
+    "Refine spacing, copy, hierarchy, and visual rhythm across this dashboard",
+    "Eliminate generic glows, purple gradients, and emoji clutter from this UI"
+  ]
+}
